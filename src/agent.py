@@ -36,3 +36,10 @@ if __name__ == "__main__":
     print("Agent:", run_agent("My order ORD001627 is very late"))
     print("Agent:", run_agent("I want a refund for ORD001627"))
     print("Agent:", run_agent("Connect me to a human for ORD001627"))
+    
+print("\n--- Chat started. Type exit to stop ---")
+while True:
+    msg = input("You: ")
+    if msg.lower() == "exit":
+        break
+    print("Agent:", run_agent(msg))
